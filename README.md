@@ -55,6 +55,7 @@ message telling you to set it.)
 Drag and drop `RecRoomDec2020Patch.dll` into `<game folder>\BepInEx\plugins\` and start
 the game.
 BepInEx logs to `<game folder>\BepInEx\LogOutput.log`; look for `Patch Loaded`.
+The Build that was used for the making of this patch was 20201210.
 
 ## Point it at your server
 
