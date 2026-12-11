@@ -11,6 +11,7 @@ Not affiliated with Against Gravity / Rec Room. No game files are included.
 | File | What it does |
 | --- | --- |
 | `Patches/Manager.cs` | Disables `EACManager`, `CheatManager`, `HileManager` and the Anti-Cheat Toolkit `InjectionDetector`, so the client never scans for or reports the injected assembly. |
+| `Patches/Images.cs` | Skips the `Content-Signature` RSA check on downloaded images, so pictures served by your own server load without Rec Room's signing key. |
 | `Patches/NameServerRedirect.cs` | Rewrites every request to `ns.rec.net` so it goes to your name server instead. |
 | `Patches/PhotonPatches.cs` | Forces the Photon realtime/voice app ids, name-server lookup and region used for matchmaking. |
 | `Plugin.cs` | BepInEx entry point (`com.randomserver.dec2020`). Defines `Plugin.Log`. |
